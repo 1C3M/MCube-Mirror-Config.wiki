@@ -1,4 +1,5 @@
 Welcome to the MCube-Mirror-Config wiki!
+
 기본 상식
 ssh로 접속하여 vnc로 작업하고 있다면
 ```
